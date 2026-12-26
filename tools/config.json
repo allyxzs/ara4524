@@ -1,0 +1,33 @@
+{
+ "n": 4524,
+ "name": "Analog Puzzles Curator",
+ "function": "analog puzzles curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#c3e88d",
+ "layout": "orbit",
+ "port": 45240,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (puzzle sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 44 h22 a10 10 0 1 1 14 0 h24 v24 a10 10 0 1 0 0 14 v24 H66 a10 10 0 1 0 -14 0 H30 V82 a10 10 0 1 1 0 -14 Z\" fill=\"none\" stroke=\"#c3e88d\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
